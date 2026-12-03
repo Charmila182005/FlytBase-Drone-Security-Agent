@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+
+# Generated runtime data
+data/
+uploads/
+outputs/
+logs/
+*.mp4
+*.avi
+*.mov
+*.pt
+*.onnx
+*.weights
